@@ -262,6 +262,27 @@ section > p {
   line-height: 1.55;
 }
 
+.project .exhibit-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  max-width: none;
+  margin-top: 0.75rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--line);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.project .exhibit-label a {
+  display: inline;
+}
+
+.project .exhibit-label .label-title {
+  color: var(--text);
+  font-style: italic;
+}
+
 footer {
   margin-top: 2rem;
   padding-top: 1rem;

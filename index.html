@@ -15,7 +15,7 @@
     >
     <meta property="og:url" content="https://gegeji.github.io/">
     <link rel="canonical" href="https://gegeji.github.io/">
-    <link rel="stylesheet" href="assets/site.css?v=20261030a">
+    <link rel="stylesheet" href="assets/site.css?v=20261116b">
     <link rel="icon" href="assets/images/favicon.png">
     <title>Wenxuan Xia</title>
     <script type="application/ld+json">
@@ -50,7 +50,8 @@
 
         <p>
           I am a PhD student at
-          <a href="https://www.hkust-gz.edu.cn/" rel="external">The Hong Kong University of Science and Technology (Guangzhou)</a>.
+          <a href="https://www.hkust-gz.edu.cn/" rel="external">The Hong Kong University of Science and Technology (Guangzhou)</a>,
+          advised by Prof. Wei Wang and Prof. Lei Li.
           My research focuses on efficient vector search and data systems, particularly approximate
           nearest-neighbor search, filtered search, and graph-based vector indexes.
         </p>
@@ -74,12 +75,12 @@
         <div class="education-entry">
           <h3>The Hong Kong University of Science and Technology (Guangzhou)</h3>
           <p>PhD in Data Science and Analytics, September 2024 to present</p>
-          <p>Advisor: Wei Wang</p>
+          <p>Supervisor: Wei Wang; co-supervisor: Lei Li</p>
         </div>
         <div class="education-entry">
           <h3>Shenzhen University</h3>
           <p>BEng in Software Engineering, September 2019 to July 2023</p>
-          <p>Undergraduate thesis advisor: Jianbin Qin</p>
+          <p>Advisor: Jianbin Qin</p>
           <p>GPA: 4.21/4.5; ranked first in the major.</p>
         </div>
       </section>
@@ -87,7 +88,7 @@
       <section aria-labelledby="publications-title">
         <h2 id="publications-title">Publications</h2>
 
-        <p class="authors-note"><sup>†</sup> equal contribution (co-first authors) · <sup>*</sup> corresponding author</p>
+        <p class="authors-note"><sup>†</sup> equal contribution (co-first authors); <sup>*</sup> corresponding author</p>
 
         <article class="publication">
           <h3>E2E: Efficient Filtered AKNN Search via Adaptive Termination</h3>
@@ -131,13 +132,14 @@
         <article class="project">
           <h3>Pinejay</h3>
           <p>
-            Pinejay is a self-hosted agent built on
-            <a href="https://github.com/nanocoai/nanoclaw" rel="external">NanoClaw</a>.
-            It runs continuously on a server, its agents run in containers, and each can use
-            Claude or Codex. I use it mostly through a Telegram forum group where each topic has
-            one purpose: keeping a journal, taking a course, or reading a daily digest.
-            It is also where I explore software development in the agentic era: Claude Code,
-            Codex, and agent teams design, build, review, and deploy it.
+            Pinejay is a personal assistant I built on
+            <a href="https://github.com/qwibitai/nanoclaw" rel="external">NanoClaw</a>
+            and run on my own server. I use it mostly through Telegram. It reminds me each evening
+            of what I said I would do but haven't, builds courses from material I provide, and draws
+            interactive diagrams when a picture explains a question better. Each assistant runs in
+            its own container and reaches the Claude and Codex SDKs through a gateway. It is also an
+            experimental project to delegate development jobs to Claude Code and Codex agents,
+            exploring proper ways of software development in the new agentic era.
           </p>
 
           <div class="project-gallery">
@@ -162,19 +164,18 @@
               <figcaption>Learning about art through conversation and visual guides.</figcaption>
             </figure>
             <figure>
-              <a href="assets/images/nanoclaw-courses-panel.jpg">
+              <a href="assets/images/pinejay-course-map.jpg">
                 <img
-                  src="assets/images/nanoclaw-courses-panel.jpg"
-                  alt="NanoClaw course dashboard showing ongoing courses, learning progress, and activity."
-                  width="1280" height="720" loading="lazy" decoding="async"
+                  src="assets/images/pinejay-course-map.jpg"
+                  alt="Pinejay course page for an introductory linear algebra course: lessons laid out on a line by chapter, side questions branching off and returning, and the current lesson open in a panel on the right."
+                  width="2752" height="1800" loading="lazy" decoding="async"
                 >
               </a>
-              <figcaption>Managing ongoing courses and tracking learning progress.</figcaption>
+              <figcaption>Following a course on a map of its lessons, with side questions branching off.</figcaption>
             </figure>
           </div>
           <p class="project-tour">
             <a href="https://gegeji.github.io/pinejay-showcase/">See Pinejay in an interactive demo</a>.
-            All data is made up.
           </p>
         </article>
 
@@ -193,9 +194,12 @@
                 width="1400" height="1190" loading="lazy" decoding="async"
               >
             </a>
-            <figcaption>
-              Poster for E2E at KDD 2026 — 100 × 85 cm, set in Avenir Next with
-              Avenir Next Condensed display. Click the image for the full-resolution PDF.
+            <figcaption class="exhibit-label">
+              <span><span class="label-title">E2E: Efficient Filtered AKNN Search via Adaptive Termination</span>
+                (<a href="assets/posters/E2E-KDD2026-poster.pdf">Full-resolution PDF</a>)</span>
+              <span>Poster, KDD 2026</span>
+              <span>100 × 85 cm</span>
+              <span>Avenir Next, with Avenir Next Condensed display</span>
             </figcaption>
           </figure>
 
@@ -207,9 +211,12 @@
                 width="1400" height="989" loading="lazy" decoding="async"
               >
             </a>
-            <figcaption>
-              Poster for Elastic Index Selection at VLDB 2026 — A1 landscape, set in Myriad Pro
-              display over a DIN Pro body. Click the image for the full-resolution PDF.
+            <figcaption class="exhibit-label">
+              <span><span class="label-title">Elastic Index Selection for Label-Hybrid AKNN Search</span>
+                (<a href="assets/posters/ELI-VLDB2026-poster.pdf">Full-resolution PDF</a>)</span>
+              <span>Poster, VLDB 2026</span>
+              <span>A1 landscape</span>
+              <span>Myriad Pro display, DIN Pro body</span>
             </figcaption>
           </figure>
         </article>
@@ -233,7 +240,7 @@
       </section>
 
       <footer>
-        <p>Last updated September 2026.</p>
+        <p>Last updated November 2026.</p>
       </footer>
     </main>
   </body>
