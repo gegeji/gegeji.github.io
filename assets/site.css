@@ -105,14 +105,13 @@ h1 {
 }
 
 .profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.65rem;
-  margin-top: 0.75rem;
+  display: inline-block;
+  margin-inline-start: 0.75rem;
+  white-space: nowrap;
 }
 
 .profile-links span {
-  color: #aaaaaa;
+  margin-inline: 0.125rem;
 }
 
 section {
@@ -304,6 +303,10 @@ footer {
 
   .profile-text {
     display: contents;
+  }
+
+  .profile-links {
+    margin-inline-start: 0;
   }
 
   .page {
