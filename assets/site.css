@@ -104,16 +104,6 @@ h1 {
   margin-bottom: 0.5rem;
 }
 
-.profile-links {
-  display: inline-block;
-  margin-inline-start: 0.75rem;
-  white-space: nowrap;
-}
-
-.profile-links span {
-  margin-inline: 0.125rem;
-}
-
 section {
   margin-top: 1.75rem;
 }
@@ -303,10 +293,6 @@ footer {
 
   .profile-text {
     display: contents;
-  }
-
-  .profile-links {
-    margin-inline-start: 0;
   }
 
   .page {
